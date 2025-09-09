@@ -1,4 +1,4 @@
-# 🎁 Sorte de Amigo Secreto
+# 🎁 Sorteo de Amigo Secreto
 
 Aplicación web para realizar sorteos de amigo secreto entre un grupo de hasta 10 participantes. Permite ingresar nombres, validarlos, mostrarlos en una lista y realizar el sorteo de forma aleatoria sin repetir resultados.
 
@@ -26,10 +26,10 @@ Aplicación web para realizar sorteos de amigo secreto entre un grupo de hasta 1
 
 Estructura del Proyecto
 / amigo-secreto
-│
-├── index.html         # Interfaz principal
-├── style.css          # Estilos opcionales
-└── script.js          # Lógica del sorteo y validaciones
+
+index.html         # Interfaz principal
+style.css          # Estilos opcionales
+script.js          # Lógica del sorteo y validaciones
 
 📌 Mejoras Futuras
 Evitar nombres duplicados.
